@@ -45,6 +45,7 @@ requirements:
     - libarrow-dataset {{ version }}
     - libarrow-substrait {{ version }}
     - libparquet {{ version }}
+    - libxml2-devel
     - r-base
     - r-r6
     - r-cpp11
