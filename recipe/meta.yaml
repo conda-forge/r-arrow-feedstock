@@ -43,6 +43,7 @@ requirements:
     - libarrow-acero {{ version }}
     - libarrow-compute {{ version }}
     - libarrow-dataset {{ version }}
+    - libarrow-s3 {{ version }}
     - libarrow-substrait {{ version }}
     - libparquet {{ version }}
     - libxml2-devel
