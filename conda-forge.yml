@@ -1,8 +1,7 @@
 bot:
   abi_migration_branches:
-  - 20.x
-  - 19.x
-  - 18.x
+  - 24.x
+  - 23.x
   check_solvable: true
 conda_build:
   pkg_format: '2'
