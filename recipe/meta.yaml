@@ -3,7 +3,7 @@
 
 package:
   name: r-arrow
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: https://www.apache.org/dyn/closer.lua/arrow/arrow-{{ version }}/apache-arrow-{{ version }}.tar.gz?action=download
@@ -13,7 +13,7 @@ source:
     - patches/0001-namespace-COMPLEX-to-avoid-clash-with-macro.patch
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
@@ -30,7 +30,7 @@ requirements:
     - {{ stdlib("c") }}
     - {{ compiler("c") }}
     - {{ compiler("cxx") }}
-    - pkg-config
+    - pkgconf
     - {{ posix }}make
     - {{ posix }}sed         # [win]
     - {{ posix }}coreutils   # [win]
@@ -38,7 +38,7 @@ requirements:
     - {{ posix }}zip         # [win]
   host:
     # Needs to be here, otherwise merge_build_host runs into issues
-    - pkg-config  # [win]
+    - pkgconf  # [win]
     - libarrow {{ version }}
     - libarrow-acero {{ version }}
     - libarrow-compute {{ version }}
