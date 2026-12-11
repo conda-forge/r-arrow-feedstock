@@ -30,7 +30,7 @@ requirements:
     - {{ stdlib("c") }}
     - {{ compiler("c") }}
     - {{ compiler("cxx") }}
-    - pkg-config
+    - pkgconf
     - {{ posix }}make
     - {{ posix }}sed         # [win]
     - {{ posix }}coreutils   # [win]
@@ -38,7 +38,7 @@ requirements:
     - {{ posix }}zip         # [win]
   host:
     # Needs to be here, otherwise merge_build_host runs into issues
-    - pkg-config  # [win]
+    - pkgconf  # [win]
     - libarrow {{ version }}
     - libarrow-acero {{ version }}
     - libarrow-compute {{ version }}
